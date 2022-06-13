@@ -15,3 +15,5 @@ The legs make use of the servo horns that come with them. The horn is inserted i
 There are three servos per leg - two in the shoulder proving three axes of movement and one in the knee allowing the foreleg/foot to move in two dimensions.
 
 The body of Mk I is printed in three parts - the frame, which holds the servos, the Servo Driver and ultimately the Raspberry Pi 3B+
+
+![Mk I](https://github.com/ChrisCarrAu/mk-i/blob/master/video/MkI.mkv)
